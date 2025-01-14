@@ -6,6 +6,8 @@ Welcome to another exciting tutorial! 🎉 In our previous tutorial, we simply a
 ## What are we going to do? 🤔  
 🎮 **Let's add character animations and button controls!** 🎉  
 
+![preview video](https://github.com/user-attachments/assets/ceffc932-b7b3-4d4b-9f31-fb23aa8afe36)
+
 ---
 
 ### 1️⃣ **Create the Scene**  
@@ -31,7 +33,7 @@ The result should look something like this:
 🔧 **What It Does**:  
 The `setLinearVelocity` node makes the player move in a specific direction. The result? A smooth movement like this:  
 🎥  
-![Player Movement Video](https://github.com/user-attachments/assets/a64d2ab6-f668-4438-a251-bd9519bd8974)  
+![XRecorderLite_14012025_170956](https://github.com/user-attachments/assets/de49c7b4-07c3-4475-9d04-bea2f556a544)
 
 3. Next, in the `onTouchEnd` event, add the following:  
 ![onTouchEnd Event](https://github.com/user-attachments/assets/3b1bac0c-1d36-4d23-87b1-bb3ece279aae)  
@@ -58,8 +60,9 @@ Repeat the above steps for the **right button**, but change the `setLinearVeloci
 Modify `onTouchStart` to start the animation. Use the `setScaleX` node to flip the animation for the left direction (`-1`) or the right direction (`1`):  
 ![Animation Direction](https://github.com/user-attachments/assets/0325f469-40f5-4dea-82e4-3abc92e64d54)  
 
-🎥 **The result should look like this**:  
-![Animation Result](https://github.com/user-attachments/assets/316c5391-41fb-4cf4-b4ad-0a91d9bd162f)  
+🎥 **The result should look like this**:
+  
+![final video](https://github.com/user-attachments/assets/ceffc932-b7b3-4d4b-9f31-fb23aa8afe36)
 
 ---
 
